@@ -1,6 +1,6 @@
 {
   "mon": {
-    "dayNote": "12/7",
+    "dayNote": "12/14",
     "slots": [
       {
         "time": "15:00",
@@ -65,7 +65,7 @@
     ]
   },
   "tue": {
-    "dayNote": "12/8",
+    "dayNote": "12/15",
     "slots": [
       {
         "time": "15:00",
@@ -130,7 +130,7 @@
     ]
   },
   "wed": {
-    "dayNote": "12/9",
+    "dayNote": "12/16",
     "slots": [
       {
         "time": "15:00",
@@ -195,7 +195,7 @@
     ]
   },
   "thu": {
-    "dayNote": "12/10\n〔定休日〕",
+    "dayNote": "12/17\n〔定休日〕",
     "slots": [
       {
         "time": "15:00",
@@ -260,7 +260,7 @@
     ]
   },
   "fri": {
-    "dayNote": "12/11",
+    "dayNote": "12/18",
     "slots": [
       {
         "time": "15:00",
@@ -325,7 +325,7 @@
     ]
   },
   "sat": {
-    "dayNote": "12/12",
+    "dayNote": "12/19",
     "slots": [
       {
         "time": "09:30",
@@ -445,11 +445,11 @@
     ]
   },
   "sun": {
-    "dayNote": "12/13",
+    "dayNote": "12/20",
     "slots": [
       {
         "time": "09:30",
-        "status": "ok",
+        "status": "info",
         "note": ""
       },
       {
